@@ -1,0 +1,14 @@
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\bin\Debug\net9.0\CalculadoracomMenu.exe
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\bin\Debug\net9.0\CalculadoracomMenu.deps.json
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\bin\Debug\net9.0\CalculadoracomMenu.runtimeconfig.json
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\bin\Debug\net9.0\CalculadoracomMenu.dll
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\bin\Debug\net9.0\CalculadoracomMenu.pdb
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.AssemblyInfoInputs.cache
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.AssemblyInfo.cs
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.csproj.CoreCompileInputs.cache
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.dll
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\refint\CalculadoracomMenu.dll
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.pdb
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\CalculadoracomMenu.genruntimeconfig.cache
+C:\Users\46290704869\Desktop\desafio0\CalculadoracomMenu\obj\Debug\net9.0\ref\CalculadoracomMenu.dll
